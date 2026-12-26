@@ -30,3 +30,10 @@ form input,form textarea{transition:border-color .2s,box-shadow .2s}form input:h
 
 /* Reveal title in successive word-sized steps; do not alter accessible text. */
 .aa-title-in{animation:aa-title .65s steps(var(--aa-words,3),end) both}[dir=rtl] .aa-title-in{animation-name:aa-title-rtl}@keyframes aa-title-rtl{from{opacity:.2;translate:0 14px;clip-path:inset(0 0 0 100%)}to{opacity:1;translate:0 0;clip-path:inset(0)}}
+
+
+/* KOMODO OS — phase 1: visual identity, scoped to existing portfolio */
+:root{--bg:#0f172a;--surface:#111c30;--card:#1e293b;--ink:#f8fafc;--muted:#bdc9d9;--soft:#aab9cf;--gold:#00e5ab;--green:#00e5ab;--primary:#00e5ab;--onprimary:#09251e;--line:#34445d;--nav:#0f172aee;--red-accent:#00e5ab;--aa-alert:#91f8d7;--aa-alert-bg:#12352f;--aa-alert-border:#26866c;--serif:Inter,"Segoe UI",sans-serif}
+:root[data-theme=light]{--bg:#f3f7fb;--surface:#e8eff6;--card:#fff;--ink:#142237;--muted:#41536b;--soft:#52657e;--gold:#006e56;--green:#00785c;--primary:#00785c;--onprimary:#fff;--line:#c7d4e3;--nav:#f3f7fbee;--red-accent:#00785c;--aa-alert:#075b45;--aa-alert-bg:#dff8ee;--aa-alert-border:#329c80}
+.hero{background:radial-gradient(ellipse at 85% 20%,#7c3aed35,transparent 55%),radial-gradient(ellipse at 10% 80%,#00e5ab22,transparent 55%),var(--bg)}
+.hero::after{background:none}.hero-pattern{opacity:.1}.hero-copy .primary{background:var(--primary);color:var(--onprimary);border-color:var(--primary);box-shadow:0 8px 28px #00e5ab25}.hero h1{letter-spacing:-.055em;font-weight:750}.hero h1 em{font-style:normal;color:var(--green)}.progress,.short-line{background:linear-gradient(90deg,#00e5ab,#7c3aed)}.gallery .lead{border-top-color:var(--green)}.filters button[aria-pressed=true]{background:var(--primary);color:var(--onprimary);border-color:var(--primary)}.aa-contact-toggle{background:#00785c}.aa-intro{background:#0f172a}.aa-intro small{color:#00e5ab}.aa-panel,.gallery .card{border-radius:20px}.head-contact,.button{border-radius:12px}.aa-halo{background:radial-gradient(circle,#00e5ab20,transparent 60%),radial-gradient(circle at 70% 70%,#7c3aed25,transparent 65%)}
