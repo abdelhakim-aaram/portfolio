@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "KOMODO OS — Abdelhakim AARAM",
+  "short_name": "KOMODO OS",
+  "description": "Portfolio Web & Mobile",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090f0c",
+  "theme_color": "#090f0c",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "komodo-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "komodo-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "komodo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
